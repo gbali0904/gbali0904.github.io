@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b12">
+<meta name="description" content="Gunjan Bali — Senior Android and Mobile Engineer with 9+ years of experience building and modernizing mobile applications with Kotlin, Java, Flutter and React Native.">
+<meta name="author" content="Gunjan Bali">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gunjan Bali — Senior Android & Mobile Engineer">
+<meta property="og:description" content="Mobile engineering, architecture and cross-platform development. Explore selected projects and experience.">
+<meta name="twitter:card" content="summary">
+<title>Gunjan Bali — Senior Android & Mobile Engineer</title>
+<link rel="canonical" href="https://gunjanbali.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080b12;--surface:#101620;--surface2:#141d29;--text:#f1f5f9;--muted:#9aa8b8;--line:#263242;--blue:#77aaff;--cyan:#79e4df;--lime:#c6f36a;--max:1120px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.7 Manrope,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--cyan)}
+button{font:inherit}
+.wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:10px;background:white;color:#111;padding:10px 14px;z-index:20}
+.skip:focus{left:12px}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(8,11,18,.82);backdrop-filter:blur(18px);border-bottom:1px solid rgba(154,168,184,.14)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-weight:800;letter-spacing:-.05em;font-size:1.05rem}.brand span{color:var(--cyan)}
+.navlinks{display:flex;gap:28px;align-items:center;color:var(--muted);font-size:.83rem;font-weight:700}
+.navlinks a:hover{color:var(--text)}
+.nav-cta{border:1px solid #3a4b60;border-radius:999px;padding:9px 16px;color:var(--text)}
+.hero{position:relative;overflow:hidden;padding:100px 0 76px;border-bottom:1px solid var(--line)}
+.hero:before{content:"";position:absolute;width:520px;height:520px;right:-150px;top:-220px;background:radial-gradient(circle,rgba(69,125,220,.20),transparent 68%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(250px,.55fr);gap:64px;align-items:end;position:relative}
+.eyebrow,.kicker,.mono{font-family:"DM Mono",monospace;text-transform:uppercase;letter-spacing:.13em;font-size:.7rem;color:var(--cyan)}
+.eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:24px}
+.eyebrow:before{content:"";width:28px;height:1px;background:var(--cyan)}
+h1{font-size:clamp(3.7rem,9vw,7.6rem);letter-spacing:-.085em;line-height:.94;margin:0 0 24px;font-weight:800}
+h1 span{display:block;color:transparent;-webkit-text-stroke:1px rgba(241,245,249,.58)}
+.roleline{font-size:clamp(1.1rem,2.3vw,1.55rem);font-weight:700;letter-spacing:-.04em;margin:0 0 14px}
+.intro{max-width:660px;color:var(--muted);font-size:1rem;margin:0}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 19px;border-radius:8px;font-size:.85rem;font-weight:800;transition:transform .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--lime);color:#10150b}.btn-primary:hover{color:#10150b}
+.btn-ghost{border:1px solid #344255;color:var(--text)}
+.hero-aside{border-left:1px solid var(--line);padding-left:28px;padding-bottom:5px}
+.aside-label{font: .68rem "DM Mono",monospace;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.aside-value{font-size:1.12rem;font-weight:800;margin:8px 0 20px}
+.stackline{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.stackline span{font: .68rem "DM Mono",monospace;color:#c6d2df;border:1px solid #334153;padding:6px 9px;border-radius:4px}
+main{padding-bottom:60px}
+.section{padding:76px 0 0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:26px}
+.kicker{margin:0 0 8px}
+h2{font-size:clamp(1.8rem,4vw,2.7rem);letter-spacing:-.06em;line-height:1.1;margin:0}
+.section-note{color:var(--muted);font-size:.8rem;max-width:320px;text-align:right}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:linear-gradient(135deg,#111a27,#0c111a)}
+.stat{padding:26px 28px;min-height:145px}
+.stat+.stat{border-left:1px solid var(--line)}
+.stat strong{display:block;font-size:2.6rem;line-height:1.1;letter-spacing:-.07em;color:var(--lime);margin-bottom:12px}
+.stat span{display:block;color:var(--muted);font-size:.82rem;max-width:28ch}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.project{position:relative;min-height:220px;padding:25px;background:linear-gradient(145deg,rgba(20,29,41,.95),rgba(13,19,29,.95));border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:transform .2s,border-color .2s}
+.project:hover{transform:translateY(-3px);border-color:#526b8a}
+.project:after{content:"";position:absolute;width:150px;height:150px;right:-90px;bottom:-100px;border:1px solid rgba(121,228,223,.18);border-radius:50%;box-shadow:0 0 0 18px rgba(121,228,223,.025),0 0 0 38px rgba(121,228,223,.02)}
+.project-top{display:flex;justify-content:space-between;gap:14px;align-items:center;margin-bottom:24px}
+.project-index{font: .7rem "DM Mono",monospace;color:var(--cyan)}
+.project-type{font: .65rem "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+h3{font-size:1.17rem;letter-spacing:-.035em;margin:0 0 9px}
+.project p{color:var(--muted);font-size:.84rem;max-width:56ch;margin:0 0 18px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;list-style:none;padding:0;margin:0}
+.tags li{font: .66rem "DM Mono",monospace;color:#bdc9d7;background:#182331;border:1px solid #2b3a4b;border-radius:4px;padding:5px 8px}
+.timeline{border-top:1px solid var(--line)}
+.job{display:grid;grid-template-columns:190px minmax(0,1fr);gap:36px;padding:25px 0;border-bottom:1px solid var(--line)}
+.job-date{font: .7rem "DM Mono",monospace;color:var(--cyan);padding-top:5px}
+.job h3{font-size:1.12rem;margin-bottom:5px}
+.company{color:var(--muted);font-size:.84rem;margin:0 0 12px}
+.job ul{color:#c0cad5;margin:0;padding-left:18px;font-size:.85rem}
+.job li+li{margin-top:5px}
+.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.skillbox{padding:20px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.skillbox h3{font-size:.9rem;margin-bottom:14px;color:var(--text)}
+.skillbox .tags li{background:#121d2a}
+.education{padding:25px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--muted)}
+.education strong{color:var(--text)}
+.contact-panel{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:32px;border:1px solid #34465a;border-radius:14px;background:radial-gradient(circle at 100% 0,rgba(92,139,222,.15),transparent 42%),#101722}
+.contact-panel h2{max-width:480px}
+.contact-copy{color:var(--muted);font-size:.84rem;margin:12px 0 0}
+.contact-links{display:grid;gap:10px;min-width:250px}
+.contact-links a{font-size:.83rem;color:#dce6f0;overflow-wrap:anywhere}
+.contact-links a span{display:inline-block;width:62px;color:var(--cyan);font: .65rem "DM Mono",monospace;text-transform:uppercase}
+.footer{padding:30px 0 42px;color:#6f7e8f;font: .68rem "DM Mono",monospace;display:flex;justify-content:space-between;gap:15px;border-top:1px solid var(--line);margin-top:72px}
+:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+@media(max-width:760px){.wrap{width:min(var(--max),calc(100% - 36px))}.nav{height:64px}.navlinks{gap:14px}.navlinks a:not(.nav-cta){display:none}.hero{padding:72px 0 54px}.hero-grid{grid-template-columns:1fr;gap:40px}.hero-aside{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}.aside-value{margin-bottom:14px}.section{padding-top:58px}.stats{grid-template-columns:1fr}.stat{min-height:auto;padding:21px 22px}.stat+.stat{border-left:0;border-top:1px solid var(--line)}.stat strong{font-size:2.2rem}.project-grid{grid-template-columns:1fr}.skill-grid{grid-template-columns:repeat(2,1fr)}.job{grid-template-columns:1fr;gap:7px}.section-head{align-items:start;flex-direction:column}.section-note{text-align:left}.contact-panel{align-items:flex-start;flex-direction:column}.contact-links{min-width:0;width:100%}}
+@media(max-width:440px){h1{font-size:3.55rem}.skill-grid{grid-template-columns:1fr}.hero-actions .btn{width:100%}.project{min-height:0}.footer{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><nav class="nav wrap" aria-label="Main navigation">
+<a class="brand" href="#top">GUNJAN<span>.</span></a>
+<div class="navlinks"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a class="nav-cta" href="#contact">Let’s talk ↗</a></div>
+</nav></div>
+<header class="hero" id="top"><div class="wrap hero-grid">
+<div>
+<p class="eyebrow">Portfolio / 2026 · Gurugram, India</p>
+<h1>Gunjan<span>Bali.</span></h1>
+<p class="roleline">Senior Android &amp; Mobile Engineer</p>
+<p class="intro">9+ years building and modernizing mobile apps with Kotlin, Java, Flutter and React Native. I turn complex product needs into reliable, maintainable mobile experiences. Available to join immediately.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#work">Explore selected work <span>↘</span></a><a class="btn btn-ghost" href="mailto:gbali0904@gmail.com">Get in touch ↗</a></div>
+</div>
+<aside class="hero-aside">
+<div class="aside-label">Engineering focus</div>
+<div class="aside-value">Modernizing mobile products from native foundations to cross-platform scale.</div>
+<div class="aside-label">Technology journey</div>
+<div class="stackline"><span>JAVA</span><span>→</span><span>KOTLIN</span><span>→</span><span>FLUTTER</span></div>
+<div class="aside-label" style="margin-top:24px">Core strengths</div>
+<div class="stackline"><span>ANDROID</span><span>ARCHITECTURE</span><span>CROSS-PLATFORM</span><span>MENTORSHIP</span></div>
+</aside>
+</div></header>
+<main id="main" class="wrap">
+<section class="section" aria-label="Career highlights"><div class="stats">
+<div class="stat"><strong>~40%</strong><span>Lower long-term development and maintenance costs from the Flutter transition.</span></div>
+<div class="stat"><strong>99.3%</strong><span>Crash-free users, a result I contributed to through monitoring and stability work.</span></div>
+<div class="stat"><strong>07</strong><span>Engineers managed and mentored at Capgemini.</span></div>
+</div></section>
+<section class="section" id="work">
+<div class="section-head"><div><p class="kicker">01 / Selected work</p><h2>Projects with impact.</h2></div><p class="section-note">A selection of mobile products, platform migrations and end-to-end delivery.</p></div>
+<div class="project-grid">
+<article class="project"><div class="project-top"><span class="project-index">PROJECT / 01</span><span class="project-type">Retail · Modernization</span></div><h3>Ashley Furniture app</h3><p>Modernized a large retail app from Java to Kotlin with modular Clean Architecture, then moved it to Flutter.</p><ul class="tags"><li>Kotlin</li><li>Flutter</li><li>BLoC</li><li>Firebase</li></ul></article>
+<article class="project"><div class="project-top"><span class="project-index">PROJECT / 02</span><span class="project-type">Telecom · Identity</span></div><h3>Airtel vendor e-KYC</h3><p>Document verification used by vendors during SIM and broadband onboarding.</p><ul class="tags"><li>Android</li><li>Kotlin</li><li>Java</li></ul></article>
+<article class="project"><div class="project-top"><span class="project-index">PROJECT / 03</span><span class="project-type">Consumer · Analytics</span></div><h3>Goals app</h3><p>Owned architecture, features, analytics and technical delivery.</p><ul class="tags"><li>React Native</li><li>Firebase Analytics</li></ul></article>
+<article class="project"><div class="project-top"><span class="project-index">PROJECT / 04</span><span class="project-type">Hospitality · Product build</span></div><h3>HotelIO</h3><p>Independently built a property-management app, modularized to scale across businesses and markets.</p><ul class="tags"><li>Android</li></ul></article>
+<article class="project"><div class="project-top"><span class="project-index">PROJECT / 05</span><span class="project-type">Mobility · GPS</span></div><h3>Inter-city travel apps</h3><p>Consumer and driver apps with GPS tracking, booking, fare calculation and push notifications.</p><ul class="tags"><li>Android</li></ul></article>
+<article class="project"><div class="project-top"><span class="project-index">PROJECT / 06</span><span class="project-type">Verification · Full stack</span></div><h3>SISPL customer verification</h3><p>Built end to end: Android app, PHP backend and REST APIs, with real-time notifications and case management.</p><ul class="tags"><li>Android</li><li>PHP</li><li>REST</li></ul></article>
+</div></section>
+<section class="section" id="experience">
+<div class="section-head"><div><p class="kicker">02 / Career path</p><h2>Experience.</h2></div><p class="section-note">Growing from Android development into mobile leadership and platform modernization.</p></div>
+<div class="timeline">
+<article class="job"><div class="job-date">JUN 2022 — JUN 2025</div><div><h3>Senior Consultant, Lead Mobile Engineer</h3><p class="company">Capgemini · Gurugram</p><ul><li>Led the Java-to-Kotlin modernization and drove the move to Flutter, writing most of the Flutter code.</li><li>Built custom packages, federated plugins and shared widgets.</li><li>Implemented OAuth, OIDC and JWT sign-in with Firebase Auth.</li><li>Managed and mentored 7 engineers.</li></ul></div></article>
+<article class="job"><div class="job-date">MAY 2019 — MAY 2022</div><div><h3>Senior Android Developer</h3><p class="company">HCL Technologies, Airtel project · Gurugram</p><ul><li>Led the e-KYC module, handling sensitive identity data with a privacy-conscious approach.</li><li>Built the Goals app in React Native.</li><li>Mentored a junior developer and was promoted to Senior.</li></ul></div></article>
+<article class="job"><div class="job-date">AUG 2018 — APR 2019</div><div><h3>Android Developer</h3><p class="company">Tangerine Creative Lab · Gurugram</p><ul><li>Built the HotelIO property-management app.</li></ul></div></article>
+<article class="job"><div class="job-date">JUL 2017 — AUG 2018</div><div><h3>Android Developer</h3><p class="company">SuperCabz Global · Gurugram</p><ul><li>Built consumer and driver apps for inter-city travel.</li></ul></div></article>
+<article class="job"><div class="job-date">JUN 2016 — JUL 2017</div><div><h3>Android Developer</h3><p class="company">Winsome Computer Media · Gurugram</p><ul><li>Built the SISPL verification app and its backend.</li></ul></div></article>
+</div></section>
+<section class="section" id="skills">
+<div class="section-head"><div><p class="kicker">03 / Toolkit</p><h2>Skills &amp; technologies.</h2></div><p class="section-note">Tools and practices used to build, ship and maintain mobile applications.</p></div>
+<div class="skill-grid">
+<div class="skillbox"><h3>Android engineering</h3><ul class="tags"><li>Kotlin</li><li>Java</li><li>Jetpack Compose</li><li>Coroutines</li><li>Flow</li><li>RxJava</li><li>Retrofit</li><li>Room</li><li>Dagger-Hilt</li><li>Gradle</li></ul></div>
+<div class="skillbox"><h3>Cross-platform</h3><ul class="tags"><li>Flutter</li><li>Dart</li><li>BLoC</li><li>Federated plugins</li><li>React Native</li><li>JavaScript</li></ul></div>
+<div class="skillbox"><h3>Architecture</h3><ul class="tags"><li>Clean Architecture</li><li>Modular</li><li>MVVM</li></ul></div>
+<div class="skillbox"><h3>APIs &amp; security</h3><ul class="tags"><li>REST</li><li>OAuth</li><li>OIDC</li><li>JWT</li><li>Firebase Auth</li></ul></div>
+<div class="skillbox"><h3>Quality &amp; delivery</h3><ul class="tags"><li>Crashlytics</li><li>Analytics</li><li>JUnit</li><li>Mockito</li><li>Espresso</li><li>CI/CD</li><li>Git</li></ul></div>
+<div class="skillbox"><h3>Ways of working</h3><ul class="tags"><li>Mentoring</li><li>Code reviews</li><li>Sprint planning</li><li>Agile</li><li>Jira</li><li>Figma</li><li>AI-assisted development</li></ul></div>
+</div></section>
+<section class="section" id="education">
+<div class="section-head"><div><p class="kicker">04 / Background</p><h2>Education &amp; certifications.</h2></div></div>
+<div class="education"><strong>B.Tech. in Information Technology</strong> · C.T.I.E.M.T., Jalandhar (2011–2015)<br><br>Generative AI Fundamentals · Kotlin for Java Developers · Agile Software Development · Agile with Atlassian Jira</div>
+</section>
+<section class="section" id="contact">
+<div class="contact-panel"><div><p class="kicker">05 / Contact</p><h2>Have a mobile challenge in mind?</h2><p class="contact-copy">Let’s talk about building reliable, scalable mobile experiences.</p><div class="hero-actions"><a class="btn btn-primary" href="mailto:gbali0904@gmail.com">Email me ↗</a><a class="btn btn-ghost" href="https://linkedin.com/in/baligunjan" target="_blank" rel="noopener">LinkedIn ↗</a></div></div>
+<div class="contact-links"><a href="mailto:gbali0904@gmail.com"><span>Email</span>gbali0904@gmail.com</a><a href="tel:+917696343553"><span>Phone</span>+91 76963 43553</a><a href="https://linkedin.com/in/baligunjan" target="_blank" rel="noopener"><span>LinkedIn</span>linkedin.com/in/baligunjan</a></div>
+</div></section>
+</main>
+<footer class="footer wrap"><span>© 2026 GUNJAN BALI</span><span>DESIGNED TO BUILD WHAT’S NEXT · GURUGRAM, INDIA</span></footer>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Gunjan Bali","jobTitle":"Senior Android and Mobile Engineer","email":"gbali0904@gmail.com","telephone":"+91 76963 43553","url":"https://gunjanbali.github.io/","sameAs":["https://www.linkedin.com/in/baligunjan/"],"address":{"@type":"PostalAddress","addressLocality":"Gurugram","addressCountry":"IN"},"knowsAbout":["Android","Kotlin","Java","Flutter","React Native","Jetpack Compose","Clean Architecture","MVVM"]}
+</script>
+</body></html>
